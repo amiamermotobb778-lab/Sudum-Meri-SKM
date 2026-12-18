@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sudum-Meri-SK | Business Management System</title>
+  <style>
+    :root { color-scheme: light; --navy:#14243b; --blue:#2563eb; --bg:#f3f6fb; }
+    * { box-sizing:border-box }
+    body { margin:0; font-family:Arial,sans-serif; background:var(--bg); color:#172033 }
+    header { background:var(--navy); color:white; padding:20px; }
+    header h1 { margin:0 0 6px; font-size:22px }
+    header p { margin:0; color:#cbd5e1 }
+    main { max-width:1000px; margin:24px auto; padding:0 16px }
+    .notice { background:#fff7db; border:1px solid #f2d27a; padding:14px; border-radius:10px; line-height:1.5 }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin-top:20px }
+    .card { background:white; border-radius:12px; padding:20px; box-shadow:0 2px 10px #16243b12 }
+    .card h2 { font-size:17px; margin:0 0 8px }
+    .card p { margin:0; color:#64748b; line-height:1.45 }
+    .login { max-width:420px; margin:22px auto; background:white; padding:22px; border-radius:12px; box-shadow:0 2px 10px #16243b12 }
+    label { display:block; font-size:14px; margin:12px 0 6px }
+    input { width:100%; padding:12px; border:1px solid #cbd5e1; border-radius:8px; font-size:16px }
+    button { margin-top:14px; width:100%; border:0; border-radius:8px; padding:12px; background:var(--blue); color:white; font-size:16px }
+    footer { text-align:center; color:#64748b; padding:24px; font-size:13px }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sudum-Meri-SK</h1>
+    <p>Complete Business Management System · ERP</p>
+  </header>
+  <main>
+    <div class="notice">
+      <strong>Initial GitHub website setup</strong><br>
+      This is the starter website interface. Login, user permissions, data storage and reports are not connected yet.
+      They must be configured with your Supabase project before real business data is used.
+    </div>
+    <section class="login">
+      <h2>Sign in</h2>
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="Enter your email" autocomplete="username">
+      <label for="password">Password</label>
+      <input id="password" type="password" placeholder="Enter your password" autocomplete="current-password">
+      <button type="button" onclick="alert('Login is not connected yet. Supabase setup is the next step.')">Login</button>
+    </section>
+    <section class="grid" aria-label="System modules">
+      <article class="card"><h2>Dashboard</h2><p>Business overview and summary.</p></article>
+      <article class="card"><h2>Data Entry</h2><p>Add and manage business records.</p></article>
+      <article class="card"><h2>Accounts</h2><p>Income, expenses and balances.</p></article>
+      <article class="card"><h2>Reports</h2><p>Daily, monthly and yearly reports.</p></article>
+      <article class="card"><h2>Users & Roles</h2><p>Admin, manager, accountant and user access.</p></article>
+      <article class="card"><h2>Settings</h2><p>System preferences and configuration.</p></article>
+    </section>
+  </main>
+  <footer>Sudum-Meri-SK · Starter interface</footer>
+</body>
+</html>
